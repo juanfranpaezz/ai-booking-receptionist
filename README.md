@@ -7,8 +7,8 @@
 > tool I/O, a deterministic 7-case eval set with a runner, and CI (ruff + mypy --strict + pytest).
 >
 > This is a **sanitized, self-contained extract** of the AI layer of a real product
-> (VINDA, a private WhatsApp appointment-booking
-> platform). It runs **with no database and no API key** in `--dry-run` mode, so you
+> (VINDA, a WhatsApp appointment-booking
+> platform, [public on GitHub](https://github.com/juanfranpaezz/vinda-app)). It runs **with no database and no API key** in `--dry-run` mode, so you
 > can see the whole agentic loop work end to end in one command.
 
 ---
@@ -36,7 +36,7 @@ expone explícitamente.
 ## Run it in 30 seconds (no API key needed)
 
 ```bash
-git clone <this repo>        # local only — nothing is published
+git clone https://github.com/juanfranpaezz/ai-booking-receptionist.git
 cd ai-booking-receptionist
 python -m booking_receptionist --dry-run      # PYTHONPATH=src python -m ...  if not installed
 ```
